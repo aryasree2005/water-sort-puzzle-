@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Water Sort Puzzle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen" class="start-screen">
+  <h1>💧 Water Sort Puzzle</h1>
+  <p>Sort all colors into separate tubes</p>
+  <button onclick="startGame()">▶ START GAME</button>
+</div>
+
+<!-- GAME SCREEN -->
+<div id="gameScreen" class="game hidden">
+  <h2>Water Sort Puzzle</h2>
+
+  <div class="top-info">
+    <span id="levelText">Level: 1</span>
+    <span id="movesText">Moves: 0</span>
+    <span id="scoreText">Score: 0</span>
+    <span id="lifeText">❤️ 3</span>
+  </div>
+
+  <div id="tubes" class="tubes"></div>
+
+  <div class="controls">
+    <button onclick="undo()">Undo</button>
+    <button onclick="restartLevel()">Restart</button>
+  </div>
+
+  <div class="sound">
+    <button id="muteBtn" onclick="toggleMute()">🔊 Sound</button>
+  </div>
+</div>
+
+<!-- WIN POPUP -->
+<div id="overlay" class="overlay hidden">
+  <div class="popup">
+    <h2>🎉 Level Completed!</h2>
+    <p id="popupScore"></p>
+    <button onclick="nextLevel()">Next Level</button>
+  </div>
+</div>
+
+<!-- FAIL POPUP -->
+<div id="failOverlay" class="overlay hidden">
+  <div class="popup">
+    <h2>❌ Failed</h2>
+    <p id="lifeInfo"></p>
+    <button onclick="useLifeline()">Retry</button>
+    <button onclick="buyLifeline()">❤️ Buy Lifeline (100)</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

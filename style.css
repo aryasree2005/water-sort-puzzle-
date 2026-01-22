@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg,#141e30,#243b55);
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+/* START SCREEN */
+.start-screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.start-screen button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #00c6ff;
+  cursor: pointer;
+}
+
+/* GAME */
+.game {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 380px;
+  margin: auto;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.top-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.tubes {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 15px 0;
+}
+
+.tube {
+  width: 55px;
+  height: 170px;
+  border: 3px solid #555;
+  border-radius: 0 0 22px 22px;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.water {
+  height: 25%;
+  background: linear-gradient(to top, currentColor 70%, #ffffff88);
+}
+
+.controls button,
+.sound button {
+  margin: 5px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #243b55;
+  color: white;
+}
+
+/* POPUPS */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 260px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
